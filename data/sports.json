@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:28:35Z",
+  "generatedAt": "2026-12-09T00:04:38Z",
   "timezone": "America/Chicago",
   "source": "ESPN public site API",
   "teams": [
@@ -308,29 +308,29 @@
       ],
       "news": [
         {
-          "title": "Langham, Peterson recall playing days at Alabama, LSU",
-          "url": "https://www.espn.com/video/clip/_/id/50686596/langham-peterson-recall-playing-days-alabama-lsu",
-          "published": "2026-12-04T21:07:18Z"
+          "title": "No. 7 LSU routs in-state foe Northwestern State, 106-37",
+          "url": "https://www.espn.com/ncw/recap?gameId=401912973",
+          "published": "2026-12-06T22:39:32.000+00:00"
         },
         {
-          "title": "Moore leads Hofstra against No. 17 LSU after 31-point game",
+          "title": "LSU's Will Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695777/lsu-wade-serve-3-game-ban-vs-south-carolina-alabama",
+          "published": "2026-12-05T22:42:51.000+00:00"
+        },
+        {
+          "title": "Niang's season-high 18 points and Dessert's double-double power No. 17 LSU past Hofstra, 86-63",
+          "url": "https://www.espn.com/ncb/recap?gameId=401921812",
+          "published": "2026-12-05T21:45:33.000+00:00"
+        },
+        {
+          "title": "SEC postpones vote on whether to expel LSU until Monday",
+          "url": "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday",
+          "published": "2026-12-05T13:26:55.000+00:00"
+        },
+        {
+          "title": "No. 17 LSU hosts Hofstra after Moore's 31-point game",
           "url": "https://www.espn.com/ncb/preview?gameId=401921812",
-          "published": "2026-12-04T09:43:41.000+00:00"
-        },
-        {
-          "title": "Sources: LSU's Will Wade to serve multigame suspension for playing RJ Luis Jr.",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50681025/sources-lsu-wade-serve-multigame-suspension",
-          "published": "2026-12-04T05:53:28.000+00:00"
-        },
-        {
-          "title": "SEC, LSU reach resolution, ending threat of expelling school",
-          "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-          "published": "2026-12-04T03:25:34Z"
-        },
-        {
-          "title": "The reasons the SEC didn't expel LSU from conference",
-          "url": "https://www.espn.com/video/clip/_/id/50678113/the-reasons-sec-expel-lsu-conference",
-          "published": "2026-12-03T21:41:46Z"
+          "published": "2026-12-05T09:23:56.000+00:00"
         }
       ]
     },
@@ -349,59 +349,36 @@
       "alternateColor": "#E64100",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "teamUrl": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears",
-      "record": "9-2",
+      "record": "10-2",
       "recordLabel": "Record",
       "standing": "1st in NFC North",
       "rank": null,
       "phase": "in-season",
       "seasonNote": null,
       "nextGame": {
-        "id": "401873100",
-        "date": "2026-12-06T18:00Z",
-        "name": "Jacksonville Jaguars at Chicago Bears",
-        "shortName": "JAX @ CHI",
-        "opponent": "Jacksonville Jaguars",
-        "opponentShort": "Jaguars",
-        "opponentAbbrev": "JAX",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+        "id": "401873111",
+        "date": "2026-12-13T18:00Z",
+        "name": "Chicago Bears at Miami Dolphins",
+        "shortName": "CHI @ MIA",
+        "opponent": "Miami Dolphins",
+        "opponentShort": "Dolphins",
+        "opponentAbbrev": "MIA",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
         "opponentRank": null,
-        "homeAway": "home",
+        "homeAway": "away",
         "neutral": false,
-        "venue": "Soldier Field",
-        "city": "Chicago, IL",
-        "broadcast": "Fox",
+        "venue": "Hard Rock Stadium",
+        "city": "Miami Gardens, FL",
+        "broadcast": "CBS",
         "status": "pre",
         "completed": false,
-        "detail": "12/6 - 1:00 PM EST",
+        "detail": "12/13 - 1:00 PM EST",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
         "result": null
       },
       "schedule": [
-        {
-          "id": "401872972",
-          "date": "2026-10-04T17:00Z",
-          "name": "New York Jets at Chicago Bears",
-          "shortName": "NYJ @ CHI",
-          "opponent": "New York Jets",
-          "opponentShort": "Jets",
-          "opponentAbbrev": "NYJ",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-          "opponentRank": null,
-          "homeAway": "home",
-          "neutral": false,
-          "venue": "Soldier Field",
-          "city": "Chicago, IL",
-          "broadcast": "Fox",
-          "status": "post",
-          "completed": true,
-          "detail": "Final",
-          "timeTbd": false,
-          "scoreFor": "23",
-          "scoreAgainst": "12",
-          "result": "W"
-        },
         {
           "id": "401872990",
           "date": "2026-10-11T17:00Z",
@@ -578,13 +555,13 @@
           "venue": "Soldier Field",
           "city": "Chicago, IL",
           "broadcast": "Fox",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/6 - 1:00 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "27",
+          "scoreAgainst": "9",
+          "result": "W"
         },
         {
           "id": "401873111",
@@ -654,23 +631,46 @@
           "scoreFor": null,
           "scoreAgainst": null,
           "result": null
+        },
+        {
+          "id": "401873169",
+          "date": "2027-01-03T21:25Z",
+          "name": "Detroit Lions at Chicago Bears",
+          "shortName": "DET @ CHI",
+          "opponent": "Detroit Lions",
+          "opponentShort": "Lions",
+          "opponentAbbrev": "DET",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+          "opponentRank": null,
+          "homeAway": "home",
+          "neutral": false,
+          "venue": "Soldier Field",
+          "city": "Chicago, IL",
+          "broadcast": "Fox",
+          "status": "pre",
+          "completed": false,
+          "detail": "1/3 - 4:25 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
         }
       ],
       "news": [
         {
-          "title": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-          "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
-          "published": "2026-12-04T20:50:47Z"
+          "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+          "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+          "published": "2026-12-08T23:41:20Z"
+        },
+        {
+          "title": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
+          "url": "https://www.espn.com/video/clip/_/id/50726164/cockcroft-loves-bears-defense-fantasy-managers-week-14",
+          "published": "2026-12-08T23:37:40Z"
         },
         {
           "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
           "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-          "published": "2026-12-04T19:43:09Z"
-        },
-        {
-          "title": "Why Swagu 'leans heavily' toward a Bears win over Jags",
-          "url": "https://www.espn.com/video/clip/_/id/50685129/why-swagu-leans-heavily-bears-win-jags",
-          "published": "2026-12-04T19:01:10Z"
+          "published": "2026-12-06T02:28:13.000+00:00"
         }
       ]
     },
@@ -689,59 +689,36 @@
       "alternateColor": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "teamUrl": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls",
-      "record": "8-13",
+      "record": "8-14",
       "recordLabel": "Record",
-      "standing": "3rd in Central Division",
+      "standing": "4th in Central Division",
       "rank": null,
       "phase": "in-season",
       "seasonNote": null,
       "nextGame": {
-        "id": "401937105",
-        "date": "2026-12-08T01:00Z",
-        "name": "Brooklyn Nets at Chicago Bulls",
-        "shortName": "BKN @ CHI",
-        "opponent": "Brooklyn Nets",
-        "opponentShort": "Nets",
-        "opponentAbbrev": "BKN",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+        "id": "401937108",
+        "date": "2026-12-11T00:00Z",
+        "name": "Chicago Bulls at Orlando Magic",
+        "shortName": "CHI @ ORL",
+        "opponent": "Orlando Magic",
+        "opponentShort": "Magic",
+        "opponentAbbrev": "ORL",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
         "opponentRank": null,
-        "homeAway": "home",
+        "homeAway": "away",
         "neutral": false,
-        "venue": "United Center",
-        "city": "Chicago, IL",
-        "broadcast": "DAZN (YES)",
+        "venue": "Kia Center",
+        "city": "Orlando, FL",
+        "broadcast": null,
         "status": "pre",
         "completed": false,
-        "detail": "12/7 - 8:00 PM EST",
+        "detail": "12/10 - 7:00 PM EST",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
         "result": null
       },
       "schedule": [
-        {
-          "id": "401910011",
-          "date": "2026-11-19T00:30Z",
-          "name": "Chicago Bulls at Brooklyn Nets",
-          "shortName": "CHI @ BKN",
-          "opponent": "Brooklyn Nets",
-          "opponentShort": "Nets",
-          "opponentAbbrev": "BKN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-          "opponentRank": null,
-          "homeAway": "away",
-          "neutral": false,
-          "venue": "Barclays Center",
-          "city": "Brooklyn, NY",
-          "broadcast": "DAZN (YES)",
-          "status": "post",
-          "completed": true,
-          "detail": "Final",
-          "timeTbd": false,
-          "scoreFor": "137",
-          "scoreAgainst": "107",
-          "result": "W"
-        },
         {
           "id": "401909309",
           "date": "2026-11-21T01:00Z",
@@ -918,13 +895,13 @@
           "venue": "United Center",
           "city": "Chicago, IL",
           "broadcast": "DAZN (YES)",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/7 - 8:00 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "91",
+          "scoreAgainst": "118",
+          "result": "L"
         },
         {
           "id": "401937108",
@@ -994,23 +971,46 @@
           "scoreFor": null,
           "scoreAgainst": null,
           "result": null
+        },
+        {
+          "id": "401910124",
+          "date": "2026-12-17T01:00Z",
+          "name": "Utah Jazz at Chicago Bulls",
+          "shortName": "UTAH @ CHI",
+          "opponent": "Utah Jazz",
+          "opponentShort": "Jazz",
+          "opponentAbbrev": "UTAH",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "opponentRank": null,
+          "homeAway": "home",
+          "neutral": false,
+          "venue": "United Center",
+          "city": "Chicago, IL",
+          "broadcast": "KJZZ-TV, Jazz+",
+          "status": "pre",
+          "completed": false,
+          "detail": "12/16 - 8:00 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
         }
       ],
       "news": [
         {
-          "title": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50681223/game-highlights",
-          "published": "2026-12-04T04:10:12Z"
+          "title": "Bulls without Josh Giddey vs. Nets due to hamstring",
+          "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
+          "published": "2026-12-08T05:27:50Z"
         },
         {
-          "title": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
-          "url": "https://www.espn.com/nba/recap?gameId=401910087",
-          "published": "2026-12-04T03:54:42Z"
+          "title": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
+          "url": "https://www.espn.com/nba/recap?gameId=401937105",
+          "published": "2026-12-08T03:38:33Z"
         },
         {
-          "title": "Matas Buzelis, Jalen Smith each score 26 as Bulls beat Knicks 123-117 for 4th straight win",
-          "url": "https://www.espn.com/nba/recap?gameId=401910071",
-          "published": "2026-12-02T03:54:32.000+00:00"
+          "title": "Brooklyn Nets vs. Chicago Bulls: Game Highlights",
+          "url": "https://www.espn.com/video/clip/_/id/50719067/game-highlights",
+          "published": "2026-12-08T03:32:59Z"
         }
       ]
     },
@@ -1029,82 +1029,36 @@
       "alternateColor": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "teamUrl": "https://www.espn.com/nhl/team/_/name/chi/chicago-blackhawks",
-      "record": "12-15-2",
+      "record": "12-17-2",
       "recordLabel": "Record",
       "standing": "8th in Central Division",
       "rank": null,
       "phase": "in-season",
       "seasonNote": null,
       "nextGame": {
-        "id": "401892856",
-        "date": "2026-12-05T01:00Z",
-        "name": "Chicago Blackhawks at St. Louis Blues",
-        "shortName": "CHI @ STL",
-        "opponent": "St. Louis Blues",
-        "opponentShort": "Blues",
-        "opponentAbbrev": "STL",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+        "id": "401892884",
+        "date": "2026-12-09T00:30Z",
+        "name": "Chicago Blackhawks at Pittsburgh Penguins",
+        "shortName": "CHI @ PIT",
+        "opponent": "Pittsburgh Penguins",
+        "opponentShort": "Penguins",
+        "opponentAbbrev": "PIT",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
         "opponentRank": null,
         "homeAway": "away",
         "neutral": false,
-        "venue": "Enterprise Center",
-        "city": "St. Louis, MO",
-        "broadcast": "CHSN, Blues App, BN+",
+        "venue": "PPG Paints Arena",
+        "city": "Pittsburgh, PA",
+        "broadcast": "ESPN+, CHSN",
         "status": "pre",
         "completed": false,
-        "detail": "12/4 - 8:00 PM EST",
+        "detail": "12/8 - 7:30 PM EST",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
         "result": null
       },
       "schedule": [
-        {
-          "id": "401892748",
-          "date": "2026-11-20T01:00Z",
-          "name": "Columbus Blue Jackets at Chicago Blackhawks",
-          "shortName": "CBJ @ CHI",
-          "opponent": "Columbus Blue Jackets",
-          "opponentShort": "Blue Jackets",
-          "opponentAbbrev": "CBJ",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-          "opponentRank": null,
-          "homeAway": "home",
-          "neutral": false,
-          "venue": "United Center",
-          "city": "Chicago, IL",
-          "broadcast": "ESPN+, CHSN, CBJNHL",
-          "status": "post",
-          "completed": true,
-          "detail": "Final",
-          "timeTbd": false,
-          "scoreFor": "2",
-          "scoreAgainst": "4",
-          "result": "L"
-        },
-        {
-          "id": "401892755",
-          "date": "2026-11-21T20:30Z",
-          "name": "Chicago Blackhawks at Calgary Flames",
-          "shortName": "CHI @ CGY",
-          "opponent": "Calgary Flames",
-          "opponentShort": "Flames",
-          "opponentAbbrev": "CGY",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
-          "opponentRank": null,
-          "homeAway": "away",
-          "neutral": false,
-          "venue": "Scotiabank Saddledome",
-          "city": "Calgary, AB",
-          "broadcast": "ESPN+, CHSN",
-          "status": "post",
-          "completed": true,
-          "detail": "Final/OT",
-          "timeTbd": false,
-          "scoreFor": "4",
-          "scoreAgainst": "3",
-          "result": "W"
-        },
         {
           "id": "401892772",
           "date": "2026-11-23T01:00Z",
@@ -1258,13 +1212,13 @@
           "venue": "Enterprise Center",
           "city": "St. Louis, MO",
           "broadcast": "CHSN, Blues App, BN+",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/4 - 8:00 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "0",
+          "scoreAgainst": "3",
+          "result": "L"
         },
         {
           "id": "401892874",
@@ -1281,13 +1235,13 @@
           "venue": "United Center",
           "city": "Chicago, IL",
           "broadcast": "ESPN+, CHSN",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/6 - 7:00 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "2",
+          "scoreAgainst": "4",
+          "result": "L"
         },
         {
           "id": "401892884",
@@ -1334,23 +1288,69 @@
           "scoreFor": null,
           "scoreAgainst": null,
           "result": null
+        },
+        {
+          "id": "401892917",
+          "date": "2026-12-13T00:00Z",
+          "name": "Utah Mammoth at Chicago Blackhawks",
+          "shortName": "UTA @ CHI",
+          "opponent": "Utah Mammoth",
+          "opponentShort": "Mammoth",
+          "opponentAbbrev": "UTA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/uta.png",
+          "opponentRank": null,
+          "homeAway": "home",
+          "neutral": false,
+          "venue": "United Center",
+          "city": "Chicago, IL",
+          "broadcast": "ESPN+, CHSN, Utah 16",
+          "status": "pre",
+          "completed": false,
+          "detail": "12/12 - 7:00 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
+        },
+        {
+          "id": "401891810",
+          "date": "2026-12-18T18:00Z",
+          "name": "Chicago Blackhawks at Ottawa Senators",
+          "shortName": "CHI @ OTT",
+          "opponent": "Ottawa Senators",
+          "opponentShort": "Senators",
+          "opponentAbbrev": "OTT",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
+          "opponentRank": null,
+          "homeAway": "away",
+          "neutral": true,
+          "venue": "PSD Bank Dome",
+          "city": "D\u00fcsseldorf",
+          "broadcast": "ESPN+, CHSN, NHL Net",
+          "status": "pre",
+          "completed": false,
+          "detail": "12/18 - 1:00 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
         }
       ],
       "news": [
         {
-          "title": "Blues take on the Blackhawks in division play",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892856",
-          "published": "2026-12-04T09:11:37Z"
+          "title": "Penguins host the Blackhawks after Crosby's 2-goal game",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892884",
+          "published": "2026-12-07T09:11:32Z"
         },
         {
-          "title": "Stamkos, Marchessault each score twice, Saros makes 11 stops, Predators beat Blackhawks 6-0",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892849",
-          "published": "2026-12-04T04:02:32Z"
+          "title": "Edmonton Oilers vs. Chicago Blackhawks: Game Highlights",
+          "url": "https://www.espn.com/video/clip/_/id/50711531/game-highlights",
+          "published": "2026-12-07T05:14:05Z"
         },
         {
-          "title": "Chicago Blackhawks vs. Nashville Predators: Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50681338/game-highlights",
-          "published": "2026-12-04T03:47:29Z"
+          "title": "Draisaitl scores NHL-leading 28th goal and has 2 assists in Oilers' victory over Blackhawks",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892874",
+          "published": "2026-12-07T02:58:32Z"
         }
       ]
     },
@@ -1879,14 +1879,14 @@
       ],
       "news": [
         {
-          "title": "East Texas A&M plays SFA on 3-game road slide",
-          "url": "https://www.espn.com/ncb/preview?gameId=401920985",
-          "published": "2026-12-04T09:43:49.000+00:00"
+          "title": "Marcus Ratcliffe gives Aggies takeaways a greater purpose",
+          "url": "https://www.espn.com/video/clip/_/id/50724804/marcus-ratcliffe-gives-aggies-takeaways-greater-purpose",
+          "published": "2026-12-08T21:15:41Z"
         },
         {
-          "title": "Texas A&M-CC faces Nicholls State on 4-game road skid",
-          "url": "https://www.espn.com/ncb/preview?gameId=401925069",
-          "published": "2026-12-04T09:43:33.000+00:00"
+          "title": "Hinker's 20 lead Lamar past East Texas A&M 90-74",
+          "url": "https://www.espn.com/ncb/recap?gameId=401920986",
+          "published": "2026-12-08T03:18:32.000+00:00"
         }
       ]
     },
@@ -2103,14 +2103,14 @@
       ],
       "news": [
         {
-          "title": "Carrington leads Wisconsin against Marquette after 21-point performance",
-          "url": "https://www.espn.com/ncb/preview?gameId=401909529",
-          "published": "2026-12-04T09:46:03.000+00:00"
+          "title": "Purdue takes on Wisconsin, seeks to break 4-game slide",
+          "url": "https://www.espn.com/ncb/preview?gameId=401921885",
+          "published": "2026-12-08T09:24:05.000+00:00"
         },
         {
-          "title": "West leads Northwestern against Wisconsin after 23-point showing",
-          "url": "https://www.espn.com/ncb/preview?gameId=401921876",
-          "published": "2026-12-01T09:45:54.000+00:00"
+          "title": "Marquette hosts Wisconsin after Carrington's 21-point performance",
+          "url": "https://www.espn.com/ncb/preview?gameId=401909529",
+          "published": "2026-12-05T09:46:33.000+00:00"
         }
       ]
     }
