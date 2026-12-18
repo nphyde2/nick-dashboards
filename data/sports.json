@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:32:34Z",
+  "generatedAt": "2026-12-18T18:05:43Z",
   "timezone": "America/Chicago",
   "source": "ESPN public site API",
   "teams": [
@@ -77,29 +77,29 @@
       ],
       "news": [
         {
+          "title": "No. 5 LSU plays High Point, looks for 12th straight victory",
+          "url": "https://www.espn.com/ncb/preview?gameId=401920419",
+          "published": "2026-12-18T09:44:57.000+00:00"
+        },
+        {
+          "title": "Kiffin says Leavitt will be LSU's QB in bowl game, names OCs",
+          "url": "https://www.espn.com/college-football/story/_/id/50812689/kiffin-says-leavitt-lsu-qb-bowl-game-names-ocs",
+          "published": "2026-12-17T22:48:39Z"
+        },
+        {
+          "title": "Sources: Ex-Giants coach Joe Judge leaves Ole Miss, rejoins Kiffin as LSU's OC",
+          "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+          "published": "2026-12-17T11:16:48.000+00:00"
+        },
+        {
           "title": "LSU vacates win from game played by RJ Luis, after SEC agreement",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791215/lsu-removes-win-which-rj-luis-played-dropping-10-0",
-          "published": "2026-12-15T20:20:13.000+00:00"
+          "published": "2026-12-16T14:36:48.000+00:00"
         },
         {
           "title": "No. 7 LSU beat Stonehill 79-30, Mikaylah Williams 3rd Tigers player in history to hit 200 career 3s",
           "url": "https://www.espn.com/ncw/recap?gameId=401912975",
           "published": "2026-12-15T19:47:32.000+00:00"
-        },
-        {
-          "title": "Sources: Ohio State working toward deal with LSU DC Blake Baker",
-          "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
-          "published": "2026-12-15T13:13:05Z"
-        },
-        {
-          "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-topples-no-1-houston-wade-touts-title-aspirations",
-          "published": "2026-12-14T02:05:49.000+00:00"
-        },
-        {
-          "title": "No. 14 LSU knocks off top-ranked Houston 76-63 in a matchup of unbeaten teams",
-          "url": "https://www.espn.com/ncb/recap?gameId=401921705",
-          "published": "2026-12-13T23:23:32.000+00:00"
         }
       ]
     },
@@ -427,19 +427,14 @@
       ],
       "news": [
         {
-          "title": "Governor signs legislation aimed to create path for Bears to stay in Illinois",
-          "url": "https://www.espn.com/nfl/story/_/id/50790548/illinois-governor-signs-act-aimed-keep-bears-illinois",
-          "published": "2026-12-15T18:28:43Z"
+          "title": "Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams",
+          "url": "https://www.espn.com/nfl/preview?gameId=401873126",
+          "published": "2026-12-17T21:42:32.000+00:00"
         },
         {
-          "title": "Sources: Bears' Devin Bush feared to have MCL sprain, expected to miss games",
-          "url": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain",
-          "published": "2026-12-14T16:33:32.000+00:00"
-        },
-        {
-          "title": "Williams' highlight-reel TD pass helps Bears hold off Dolphins 29-23 and extend win streak to 8",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873111",
-          "published": "2026-12-13T22:18:44.000+00:00"
+          "title": "Liam Coen and Ben Johnson meet again as the Jacksonville Jaguars visit the Chicago Bears",
+          "url": "https://www.espn.com/nfl/preview?gameId=401873100",
+          "published": "2026-12-03T22:45:33.000+00:00"
         }
       ]
     },
@@ -458,59 +453,36 @@
       "alternateColor": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "teamUrl": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls",
-      "record": "10-15",
+      "record": "11-15",
       "recordLabel": "Record",
       "standing": "2nd in Central Division",
       "rank": null,
       "phase": "in-season",
       "seasonNote": null,
       "nextGame": {
-        "id": "401910124",
-        "date": "2026-12-17T01:00Z",
-        "name": "Utah Jazz at Chicago Bulls",
-        "shortName": "UTAH @ CHI",
-        "opponent": "Utah Jazz",
-        "opponentShort": "Jazz",
-        "opponentAbbrev": "UTAH",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+        "id": "401910144",
+        "date": "2026-12-19T01:00Z",
+        "name": "Chicago Bulls at San Antonio Spurs",
+        "shortName": "CHI @ SA",
+        "opponent": "San Antonio Spurs",
+        "opponentShort": "Spurs",
+        "opponentAbbrev": "SA",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
         "opponentRank": null,
-        "homeAway": "home",
+        "homeAway": "away",
         "neutral": false,
-        "venue": "United Center",
-        "city": "Chicago, IL",
-        "broadcast": "KJZZ-TV, Jazz+",
+        "venue": "Frost Bank Center",
+        "city": "San Antonio, TX",
+        "broadcast": "DAZN SAS",
         "status": "pre",
         "completed": false,
-        "detail": "12/16 - 8:00 PM EST",
+        "detail": "12/18 - 8:00 PM EST",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
         "result": null
       },
       "schedule": [
-        {
-          "id": "401909318",
-          "date": "2026-11-26T00:00Z",
-          "name": "Chicago Bulls at Charlotte Hornets",
-          "shortName": "CHI @ CHA",
-          "opponent": "Charlotte Hornets",
-          "opponentShort": "Hornets",
-          "opponentAbbrev": "CHA",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-          "opponentRank": null,
-          "homeAway": "away",
-          "neutral": false,
-          "venue": "Spectrum Center",
-          "city": "Charlotte, NC",
-          "broadcast": null,
-          "status": "post",
-          "completed": true,
-          "detail": "Final",
-          "timeTbd": false,
-          "scoreFor": "107",
-          "scoreAgainst": "105",
-          "result": "W"
-        },
         {
           "id": "401910048",
           "date": "2026-11-29T01:00Z",
@@ -687,13 +659,13 @@
           "venue": "United Center",
           "city": "Chicago, IL",
           "broadcast": "KJZZ-TV, Jazz+",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/16 - 8:00 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "131",
+          "scoreAgainst": "96",
+          "result": "W"
         },
         {
           "id": "401910144",
@@ -763,23 +735,41 @@
           "scoreFor": null,
           "scoreAgainst": null,
           "result": null
+        },
+        {
+          "id": "401910177",
+          "date": "2026-12-24T00:30Z",
+          "name": "Chicago Bulls at Miami Heat",
+          "shortName": "CHI @ MIA",
+          "opponent": "Miami Heat",
+          "opponentShort": "Heat",
+          "opponentAbbrev": "MIA",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+          "opponentRank": null,
+          "homeAway": "away",
+          "neutral": false,
+          "venue": "Kaseya Center",
+          "city": "Miami, FL",
+          "broadcast": null,
+          "status": "pre",
+          "completed": false,
+          "detail": "12/23 - 7:30 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
         }
       ],
       "news": [
         {
+          "title": "Matas Buzelis scores 19 and reserves help Bulls to biggest win since 2023, 131-96 over Jazz",
+          "url": "https://www.espn.com/nba/recap?gameId=401910124",
+          "published": "2026-12-17T03:51:33.000+00:00"
+        },
+        {
           "title": "Giannis Antetokounmpo has a triple-double in the Heat's 125-120 win over the Bulls",
           "url": "https://www.espn.com/nba/recap?gameId=401910108",
-          "published": "2026-12-15T04:44:35Z"
-        },
-        {
-          "title": "Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win",
-          "url": "https://www.espn.com/nba/recap?gameId=401910101",
-          "published": "2026-12-14T01:33:33.000+00:00"
-        },
-        {
-          "title": "Rockets play the Bulls, look for 8th straight win",
-          "url": "https://www.espn.com/nba/preview?gameId=401910101",
-          "published": "2026-12-12T07:03:36.000+00:00"
+          "published": "2026-12-15T04:44:35.000+00:00"
         }
       ]
     },
@@ -1107,11 +1097,6 @@
       ],
       "news": [
         {
-          "title": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
-          "url": "https://www.espn.com/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury",
-          "published": "2026-12-14T23:04:11Z"
-        },
-        {
           "title": "Mammoth score 3 short-handed goals in a 7-1 romp over the Blackhawks",
           "url": "https://www.espn.com/nhl/recap?gameId=401892917",
           "published": "2026-12-13T02:37:33.000+00:00"
@@ -1120,6 +1105,11 @@
           "title": "Blackhawks bring 5-game losing streak into matchup with the Mammoth",
           "url": "https://www.espn.com/nhl/preview?gameId=401892917",
           "published": "2026-12-11T09:11:40.000+00:00"
+        },
+        {
+          "title": "Kyle Connor had 2 goals and an assist to help the Jets beat the Blackhawks 5-2",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892901",
+          "published": "2026-12-11T03:00:33.000+00:00"
         }
       ]
     },
@@ -1458,14 +1448,14 @@
       "schedule": [],
       "news": [
         {
-          "title": "Robinson scores 30 as Central Arkansas knocks off East Texas A&M 93-87",
-          "url": "https://www.espn.com/ncb/recap?gameId=401917943",
-          "published": "2026-12-16T03:30:38.000+00:00"
+          "title": "Texas A&M-CC hosts Lamar following Collins' 20-point performance",
+          "url": "https://www.espn.com/ncb/preview?gameId=401925017",
+          "published": "2026-12-18T09:45:41.000+00:00"
         },
         {
-          "title": "Robinson leads Central Arkansas against East Texas A&M",
-          "url": "https://www.espn.com/ncb/preview?gameId=401917943",
-          "published": "2026-12-15T09:44:32.000+00:00"
+          "title": "East Texas A&M faces SE Louisiana following Diakite's 27-point game",
+          "url": "https://www.espn.com/ncb/preview?gameId=401920822",
+          "published": "2026-12-18T09:43:32.000+00:00"
         }
       ]
     },
@@ -1543,14 +1533,14 @@
       ],
       "news": [
         {
+          "title": "Auburn squares off against Wisconsin",
+          "url": "https://www.espn.com/ncb/preview?gameId=401920803",
+          "published": "2026-12-18T09:45:02.000+00:00"
+        },
+        {
           "title": "Villanova Wildcats face the Wisconsin Badgers",
           "url": "https://www.espn.com/ncb/preview?gameId=401920897",
           "published": "2026-12-12T09:45:46.000+00:00"
-        },
-        {
-          "title": "Purdue takes on Wisconsin, seeks to break 4-game slide",
-          "url": "https://www.espn.com/ncb/preview?gameId=401921885",
-          "published": "2026-12-08T09:24:05.000+00:00"
         }
       ]
     }
