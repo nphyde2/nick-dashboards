@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:54:31Z",
+  "generatedAt": "2026-12-25T19:17:51Z",
   "timezone": "America/Chicago",
   "source": "ESPN public site API",
   "teams": [
@@ -77,6 +77,16 @@
       ],
       "news": [
         {
+          "title": "LSU (12-0) beats Louisiana-Lafayette in first game without suspended Will Wade",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50863504/lsu-beats-louisiana-lafayette-first-game-suspended-coach-wade",
+          "published": "2026-12-23T15:42:07.000+00:00"
+        },
+        {
+          "title": "No. 4 LSU plays without suspended coach Will Wade in 83-66 victory over Louisiana-Lafayette",
+          "url": "https://www.espn.com/ncb/recap?gameId=401921813",
+          "published": "2026-12-23T01:56:45.000+00:00"
+        },
+        {
           "title": "Dioubate and No. 4 LSU host Louisiana",
           "url": "https://www.espn.com/ncb/preview?gameId=401921813",
           "published": "2026-12-22T09:44:52.000+00:00"
@@ -90,16 +100,6 @@
           "title": "Mikaylah Williams scores 27 as No. 7 LSU remains undefeated with 83-73 win over No. 11 UConn",
           "url": "https://www.espn.com/ncw/recap?gameId=401911786",
           "published": "2026-12-20T20:31:32.000+00:00"
-        },
-        {
-          "title": "Skyy Clark, eligibility restored, scores season-high 22 points in LSU win",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-          "published": "2026-12-19T13:47:28.000+00:00"
-        },
-        {
-          "title": "Clark's season-high 22 points after a favorable court ruling lifts No. 5 LSU over High Point 113-74",
-          "url": "https://www.espn.com/ncb/recap?gameId=401920419",
-          "published": "2026-12-19T03:17:33.000+00:00"
         }
       ]
     },
@@ -139,9 +139,9 @@
         "venue": "Soldier Field",
         "city": "Chicago, IL",
         "broadcast": "Netflix",
-        "status": "pre",
+        "status": "in",
         "completed": false,
-        "detail": "12/25 - 1:00 PM EST",
+        "detail": "4:07 - 2nd",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
@@ -347,9 +347,9 @@
           "venue": "Soldier Field",
           "city": "Chicago, IL",
           "broadcast": "Netflix",
-          "status": "pre",
+          "status": "in",
           "completed": false,
-          "detail": "12/25 - 1:00 PM EST",
+          "detail": "4:07 - 2nd",
           "timeTbd": false,
           "scoreFor": null,
           "scoreAgainst": null,
@@ -404,19 +404,19 @@
       ],
       "news": [
         {
-          "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-          "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-          "published": "2026-12-20T19:19:42.000+00:00"
+          "title": "Bears center Jones replaces Bradbury, makes first NFL start",
+          "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+          "published": "2026-12-25T19:11:58Z"
         },
         {
-          "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873126",
-          "published": "2026-12-20T15:49:37.000+00:00"
+          "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+          "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+          "published": "2026-12-25T18:20:11Z"
         },
         {
-          "title": "Bears coach Johnson sees plenty of similarities as Chicago faces the Bills in matchup of 11-2 teams",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873126",
-          "published": "2026-12-17T21:42:32.000+00:00"
+          "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+          "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
+          "published": "2026-12-25T03:04:19Z"
         }
       ]
     },
@@ -435,59 +435,36 @@
       "alternateColor": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "teamUrl": "https://www.espn.com/nba/team/_/name/chi/chicago-bulls",
-      "record": "12-17",
+      "record": "13-17",
       "recordLabel": "Record",
       "standing": "3rd in Central Division",
       "rank": null,
       "phase": "in-season",
       "seasonNote": null,
       "nextGame": {
-        "id": "401910177",
-        "date": "2026-12-24T00:30Z",
-        "name": "Chicago Bulls at Miami Heat",
-        "shortName": "CHI @ MIA",
-        "opponent": "Miami Heat",
-        "opponentShort": "Heat",
-        "opponentAbbrev": "MIA",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+        "id": "401910192",
+        "date": "2026-12-27T01:00Z",
+        "name": "Detroit Pistons at Chicago Bulls",
+        "shortName": "DET @ CHI",
+        "opponent": "Detroit Pistons",
+        "opponentShort": "Pistons",
+        "opponentAbbrev": "DET",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
         "opponentRank": null,
-        "homeAway": "away",
+        "homeAway": "home",
         "neutral": false,
-        "venue": "Kaseya Center",
-        "city": "Miami, FL",
+        "venue": "United Center",
+        "city": "Chicago, IL",
         "broadcast": "NBA League Pass",
         "status": "pre",
         "completed": false,
-        "detail": "12/23 - 7:30 PM EST",
+        "detail": "12/26 - 8:00 PM EST",
         "timeTbd": false,
         "scoreFor": null,
         "scoreAgainst": null,
         "result": null
       },
       "schedule": [
-        {
-          "id": "401937105",
-          "date": "2026-12-08T01:00Z",
-          "name": "Brooklyn Nets at Chicago Bulls",
-          "shortName": "BKN @ CHI",
-          "opponent": "Brooklyn Nets",
-          "opponentShort": "Nets",
-          "opponentAbbrev": "BKN",
-          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-          "opponentRank": null,
-          "homeAway": "home",
-          "neutral": false,
-          "venue": "United Center",
-          "city": "Chicago, IL",
-          "broadcast": "DAZN (YES)",
-          "status": "post",
-          "completed": true,
-          "detail": "Final",
-          "timeTbd": false,
-          "scoreFor": "91",
-          "scoreAgainst": "118",
-          "result": "L"
-        },
         {
           "id": "401937108",
           "date": "2026-12-11T00:00Z",
@@ -664,13 +641,13 @@
           "venue": "Kaseya Center",
           "city": "Miami, FL",
           "broadcast": "NBA League Pass",
-          "status": "pre",
-          "completed": false,
-          "detail": "12/23 - 7:30 PM EST",
+          "status": "post",
+          "completed": true,
+          "detail": "Final",
           "timeTbd": false,
-          "scoreFor": null,
-          "scoreAgainst": null,
-          "result": null
+          "scoreFor": "143",
+          "scoreAgainst": "110",
+          "result": "W"
         },
         {
           "id": "401910192",
@@ -740,23 +717,41 @@
           "scoreFor": null,
           "scoreAgainst": null,
           "result": null
+        },
+        {
+          "id": "401910246",
+          "date": "2027-01-03T01:00Z",
+          "name": "Los Angeles Lakers at Chicago Bulls",
+          "shortName": "LAL @ CHI",
+          "opponent": "Los Angeles Lakers",
+          "opponentShort": "Lakers",
+          "opponentAbbrev": "LAL",
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "opponentRank": null,
+          "homeAway": "home",
+          "neutral": false,
+          "venue": "United Center",
+          "city": "Chicago, IL",
+          "broadcast": "Spectrum Sports Net, Spectrum Sports Net +",
+          "status": "pre",
+          "completed": false,
+          "detail": "1/2 - 8:00 PM EST",
+          "timeTbd": false,
+          "scoreFor": null,
+          "scoreAgainst": null,
+          "result": null
         }
       ],
       "news": [
         {
-          "title": "Chicago Bulls vs. Miami Heat: Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50854233/game-highlights",
-          "published": "2026-12-22T03:32:58Z"
+          "title": "Thompson, Pistons to visit Giddey, Bulls",
+          "url": "https://www.espn.com/nba/preview?gameId=401910192",
+          "published": "2026-12-25T07:03:37Z"
         },
         {
-          "title": "Adebayo, Antetokounmpo each score 24, Thompson makes milestone 3 and Heat hold off Bulls 128-122",
-          "url": "https://www.espn.com/nba/recap?gameId=401910163",
-          "published": "2026-12-22T03:22:33Z"
-        },
-        {
-          "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
-          "url": "https://www.espn.com/nba/recap?gameId=401910147",
-          "published": "2026-12-20T04:57:44.000+00:00"
+          "title": "Bulls go on huge 2nd-half run, roll past Heat 143-110 and snap Miami's 13-game home win streak",
+          "url": "https://www.espn.com/nba/recap?gameId=401910177",
+          "published": "2026-12-24T03:03:39.000+00:00"
         }
       ]
     },
@@ -1399,11 +1394,6 @@
           "title": "Houston Astros host the Chicago White Sox Wednesday",
           "url": "https://www.espn.com/mlb/preview?gameId=401816780",
           "published": "2026-09-02T08:03:19.000+00:00"
-        },
-        {
-          "title": "Chicago White Sox give team-themed papal miter to Pope Leo",
-          "url": "https://www.espn.com/mlb/story/_/id/49743444/chicago-white-sox-pope-leo-xiv-hat-miter",
-          "published": "2026-08-27T17:51:25.000+00:00"
         }
       ]
     },
@@ -1435,9 +1425,9 @@
       "schedule": [],
       "news": [
         {
-          "title": "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-          "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-          "published": "2026-12-22T17:24:03Z"
+          "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+          "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
+          "published": "2026-12-23T22:08:47Z"
         },
         {
           "title": "Mukuna's 25 lead Texas A&M-CC past SFA 81-78",
